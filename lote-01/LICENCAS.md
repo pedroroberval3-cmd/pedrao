@@ -88,7 +88,7 @@
 | 07 | [Lone ear of wheat (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Lone_ear_of_wheat_%28Unsplash%29.jpg) | Jez Timms jeztimms | CC0 |
 | 07 | [Alone with sunset (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Alone_with_sunset_%28Unsplash%29.jpg) | Tiko Giorgadze domenika | CC0 |
 | 07 | [Man in field setting sun (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Man_in_field_setting_sun_%28Unsplash%29.jpg) | Maxim Smith zoner | CC0 |
-| 07 | [Fog and Forest (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Fog_and_Forest_%28Unsplash%29.jpg) | Andrew Neel andrewtneel | CC0 |
+| 07 | [A storm is coming (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:A_storm_is_coming_%28Unsplash%29.jpg) | Witch Kiki littlewitch | CC0 |
 | 07 | [Arid mountains (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Arid_mountains_%28Unsplash%29.jpg) | Jon Grogan jongrogan110 | CC0 |
 | 07 | [Light (Unsplash ECngFXxbhD4).jpg](https://commons.wikimedia.org/wiki/File:Light_%28Unsplash_ECngFXxbhD4%29.jpg) | adrian aows | CC0 |
 | 07 | [Misty path (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Misty_path_%28Unsplash%29.jpg) | Alessio Lin lin_alessio | CC0 |

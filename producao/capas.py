@@ -5,7 +5,7 @@ from cena import crop916
 from edl import EDL,LOOK
 from roteiros import V
 from montagem import curve,vinheta
-S='/tmp/claude-0/s/383307807710/scratchpad/'; C={'01':('205',270),'02':('035',560),'03':('191',560),'04':('141',420),'05':('060',300),'06':('107',290),'07':('123',900),'08':('012',1050),'09':('039',560),'10':('028',300)}
+S='/tmp/claude-0/s/383307807710/scratchpad/'; C={'01':('205',270),'02':('035',560),'03':('191',560),'04':('141',420),'05':('060',300),'06':('107',290),'07':('285',300),'08':('012',1050),'09':('039',560),'10':('028',300)}
 os.makedirs(sys.argv[1],exist_ok=True)
 for v,(n,y) in C.items():
     x=next(q for b in EDL[v] for q in b if q['f'][:3]==n); im=cv2.resize(crop916(cv2.imread(S+'com/m/'+x['f']),x['x'],x['y']),(1080,1920),interpolation=cv2.INTER_AREA)
