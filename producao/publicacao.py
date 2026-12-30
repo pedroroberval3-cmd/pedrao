@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 # (data, hora TikTok, hora YouTube, motivo do teste)
-CAL={"08":("2026-12-29","19:30","16:00","Abre o lote com o vídeo mais propenso a gerar comentários; faixa de pico da conta atual"),
-"04":("2026-12-30","20:30","18:00","Noite: mensagem para enviar a alguém da família"),
-"03":("2026-12-31","12:00","11:00","Último dia do ano: 'virada da página' conversa com a data"),
+CAL={"03":("2026-12-31","19:30","18:00","Véspera de Ano-Novo: 'virada da página' conversa com a data"),
 "06":("2027-01-01","18:00","17:00","Ano-Novo: tema recomeço"),
-"01":("2027-01-02","21:00","16:00","Teste de sábado à noite"),
+"08":("2027-01-02","21:00","16:00","Teste de sábado à noite com o vídeo mais propenso a gerar comentários"),
 "09":("2027-01-03","19:00","20:00","Domingo à noite: tom íntimo"),
 "05":("2027-01-04","06:30","06:15","Oração da manhã na primeira segunda-feira do ano"),
 "02":("2027-01-05","22:45","22:30","Oração da madrugada: teste de fim de noite"),
 "07":("2027-01-06","12:15","13:00","Teste de horário de almoço"),
-"10":("2027-01-07","19:30","18:30","Fim de expediente: tema cansaço; repete a faixa do 1º dia para comparar")}
+"10":("2027-01-07","19:30","18:30","Fim de expediente: tema cansaço; repete a faixa do 1º dia para comparar"),
+"01":("2027-01-08","20:15","16:15","Teste de sexta à noite"),
+"04":("2027-01-09","11:00","10:30","Sábado de manhã: mensagem para enviar a alguém da família")}
 P={
 "01":dict(yt="Ela só tocou na roupa de Jesus (Marcos 5) #shorts",
  tt="Doze anos esperando, e bastou um toque. O que mais me marca não é a cura: é o nome que ela ouviu depois. Qual é o toque que você está adiando?",
@@ -52,6 +52,8 @@ P={
  desc="Depois do Monte Carmelo, Elias chegou ao limite. Deus cuidou primeiro do corpo dele: comida, água e descanso. Leia 1 Reis 19:3-8.\n\nSe você está em sofrimento, procure ajuda. O CVV atende 24 horas pelo telefone 188 e em cvv.org.br.",
  tags=["#elias","#cansaco","#descanso","#biblia","#cuidado"], fix="O que você precisa hoje: comer, dormir ou pedir ajuda?"),
 }
+# a licença do modelo de voz pede que o conteúdo gerado por máquina seja identificado
+for _p in P.values(): _p['tt']+=' (Narração com voz de IA.)'; _p['desc']+='\n\nNarração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).'
 if __name__=='__main__':
     from datetime import date
     for k,(d,a,b,_) in CAL.items(): print(k,d,date.fromisoformat(d).strftime('%a'),a,b,len(P[k]['yt']))
