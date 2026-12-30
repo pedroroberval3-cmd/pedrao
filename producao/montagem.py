@@ -15,7 +15,7 @@ def vinheta():
     v*=1-.20*np.exp(-((y-1240)/210)**2)     # apoio discreto para a leitura da legenda
     return cv2.merge([(v*255).astype(np.uint8)]*3)
 def apoio():   # escurece de leve a faixa do gancho escrito
-    y=np.arange(H,dtype=np.float32)[:,None]; g=1-.42*np.exp(-((y-515)/170)**2); return cv2.merge([np.repeat((g*255).astype(np.uint8),W,1)]*3)
+    y=np.arange(H,dtype=np.float32)[:,None]; g=1-.36*np.exp(-((y-515)/260)**2); return cv2.merge([np.repeat((g*255).astype(np.uint8),W,1)]*3)
 class Part:
     def __init__(s,kind,seed):
         s.k=kind; r=s.r=np.random.default_rng(seed); n={'poeira':42,'brasas':46,'chuva':110,'nada':0}[kind]; s.p=np.c_[r.random(n)*W/2,r.random(n)*H/2,r.random(n),r.random(n)*6.28]
@@ -47,7 +47,7 @@ def main(v,out,trecho=None):
         for s in sh: d=(z-a)*s.get('p',1)/ws; shots.append((t,t+d,s)); t+=d
     lut=curve(look); vin=vinheta(); sombra=apoio(); part=Part(look.get('fx','poeira'),int(v)); rng=np.random.default_rng(1)
     grain=[cv2.resize(rng.normal(0,1,(H//2+40,W//2+40)).astype(np.float32),None,fx=2,fy=2)*look.get('gr',2.6) for _ in range(3)]
-    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',B+f'mix/{v}.wav','-vf',f"ass={B}sub/{v}.ass:fontsdir={B}fonts,format=yuv420p",'-c:v','libx264','-preset','medium','-crf','20','-maxrate','7M','-bufsize','14M','-profile:v','high','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest','-threads','2',out]
+    cmd=['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',B+f'mix/{v}.wav','-vf',f"ass={B}sub/{v}.ass:fontsdir={B}fonts,format=yuv420p",'-c:v','libx264','-preset','faster','-crf','20','-maxrate','7M','-bufsize','14M','-profile:v','high','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest','-threads','2',out]
     p=subprocess.Popen(cmd,stdin=subprocess.PIPE); i=0; prev=None; N=int(D*FPS); XF=7
     for k,(a,z,s) in enumerate(shots):
         n=round(z*FPS)-round(a*FPS); path=B+'com/m/'+s['f']; ex=XF if k<len(shots)-1 and shots[k+1][2].get('xf') else 0

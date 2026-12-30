@@ -4,6 +4,7 @@ from PIL import ImageFont
 S='/tmp/claude-0/s/383307807710/scratchpad/'; OFF=.25
 QUOTE={"01":[6],"02":[5],"03":[2,4],"04":[1],"05":[6],"06":[4],"07":[2,4],"08":[2,4],"09":[4],"10":[0,5]}
 REFQ={"01":{6:"Marcos 5:34"},"02":{5:"Salmo 4:8"},"03":{2:"Gênesis 40:14",4:"Gênesis 41:1"},"04":{1:"Lucas 15:19"},"05":{6:"Salmo 143:8"},"06":{4:"João 21:15-17"},"07":{2:"Juízes 6:12",4:"Juízes 6:16"},"08":{2:"2 Coríntios 1:8",4:"2 Coríntios 1:9"},"09":{4:"João 11:35"},"10":{0:"1 Reis 19:4",5:"1 Reis 19:7"}}
+TRECHO={('01',6):(2,99),('03',2):(10,99),('03',4):(12,99),('04',1):(0,9),('06',4):(8,99),('07',2):(6,99),('07',4):(8,99),('08',2):(9,99),('08',4):(6,99),('09',4):(0,2),('10',0):(14,99),('10',5):(4,99)}
 def cabe(l,mx,alvo):
     z=alvo
     while ImageFont.truetype(S+'fonts/Cinzel-Bold.ttf',z).getlength(l)>mx: z-=2
@@ -45,7 +46,8 @@ for v in sys.argv[1:] or V:
                 d=int(max(0,(w['t']+OFF-.05-s))*1000); col=r'\1c&H4FC3FF&' if w['h'] else r'\1c&HFFFFFF&'
                 tx+=r'{\alpha&HFF&\fscx92\fscy92'+col+rf'\t({d},{d+90},\alpha&H00&\fscx100\fscy100)'+'}'+w['w']+' '
             o+=f"Dialogue: 1,{ts(s)},{ts(e)},L,,0,0,0,,{tx.strip()}\n"
-        if bi in REFQ[v]: o+=f"Dialogue: 0,{ts(b['t0']+OFF)},{ts(b['t1']+OFF+.3)},R,,0,0,0,,{{\\pos(540,1400)\\fad(250,200)}}{REFQ[v][bi]} · ACF\n"
+        W=b['words']; i0,i1=TRECHO.get((v,bi),(0,len(W))); t0=W[i0]['t']; t1=W[i1]['t']-.35 if i1<len(W) else b['t1']   # referência só enquanto a citação literal é dita
+        if bi in REFQ[v]: print(v,REFQ[v][bi],'|',' '.join(w['w'] for w in W[i0:i1])); o+=f"Dialogue: 0,{ts(t0+OFF)},{ts(t1+OFF+.3)},R,,0,0,0,,{{\\pos(540,1400)\\fad(250,200)}}{REFQ[v][bi]} · ACF\n"
     ls=V[v]['capa'].split('|'); z=int(min(cabe(l,840,100) for l in ls)*1.35); y=470   # gancho escrito nos primeiros segundos
     for k,l in enumerate(ls): o+=f"Dialogue: 2,0:00:00.00,{ts(3.0)},T,,0,0,0,,{{\\fs{z}\\pos(540,{y+int(k*z*.92)})\\fad(0,350)}}{l}\n"
     b=J['beats'][-1]; o+=f"Dialogue: 0,{ts(b['t0']+OFF+.4)},{ts(J['dur']+1.3)},R,,0,0,0,,{{\\pos(540,1400)\\fad(400,300)}}{V[v]['ref']}\n"
