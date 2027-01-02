@@ -42,5 +42,5 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Se quiser, escreva aqui o nome de quem faz falta. Este é um espaço de respeito.
 
-**Data sugerida:** 03/01/2027 (domingo) · TikTok 19:00 · YouTube 20:00 (horário de Brasília)  
+**Data sugerida:** 10/01/2027 (domingo) · TikTok 19:00 · YouTube 20:00 (horário de Brasília)  
 **Por que testar este horário:** Domingo à noite: tom íntimo.

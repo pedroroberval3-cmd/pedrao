@@ -43,4 +43,4 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 **Comentário para fixar:** O que você precisa hoje: comer, dormir ou pedir ajuda?
 
 **Data sugerida:** 07/01/2027 (quinta) · TikTok 19:30 · YouTube 18:30 (horário de Brasília)  
-**Por que testar este horário:** Fim de expediente: tema cansaço; repete a faixa do 1º dia para comparar.
+**Por que testar este horário:** Fim de expediente: tema cansaço.

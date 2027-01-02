@@ -43,5 +43,5 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Sua espera já dura dias, meses ou anos? Conte aqui, sem precisar explicar o motivo.
 
-**Data sugerida:** 31/12/2026 (quinta) · TikTok 19:30 · YouTube 18:00 (horário de Brasília)  
-**Por que testar este horário:** Véspera de Ano-Novo: 'virada da página' conversa com a data.
+**Data sugerida:** 11/01/2027 (segunda) · TikTok 19:30 · YouTube 18:00 (horário de Brasília)  
+**Por que testar este horário:** Repete a faixa do dia 07/01 com outro tema, para comparar.

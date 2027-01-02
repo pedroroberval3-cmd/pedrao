@@ -1,15 +1,15 @@
 # -*- coding: utf-8 -*-
 # (data, hora TikTok, hora YouTube, motivo do teste)
-CAL={"03":("2026-12-31","19:30","18:00","Véspera de Ano-Novo: 'virada da página' conversa com a data"),
-"06":("2027-01-01","18:00","17:00","Ano-Novo: tema recomeço"),
-"08":("2027-01-02","21:00","16:00","Teste de sábado à noite com o vídeo mais propenso a gerar comentários"),
-"09":("2027-01-03","19:00","20:00","Domingo à noite: tom íntimo"),
-"05":("2027-01-04","06:30","06:15","Oração da manhã na primeira segunda-feira do ano"),
+CAL={"05":("2027-01-04","06:30","06:15","Oração da manhã na primeira segunda-feira do ano"),
 "02":("2027-01-05","22:45","22:30","Oração da madrugada: teste de fim de noite"),
 "07":("2027-01-06","12:15","13:00","Teste de horário de almoço"),
-"10":("2027-01-07","19:30","18:30","Fim de expediente: tema cansaço; repete a faixa do 1º dia para comparar"),
+"10":("2027-01-07","19:30","18:30","Fim de expediente: tema cansaço"),
 "01":("2027-01-08","20:15","16:15","Teste de sexta à noite"),
-"04":("2027-01-09","11:00","10:30","Sábado de manhã: mensagem para enviar a alguém da família")}
+"04":("2027-01-09","11:00","10:30","Sábado de manhã: mensagem para enviar a alguém da família"),
+"09":("2027-01-10","19:00","20:00","Domingo à noite: tom íntimo"),
+"03":("2027-01-11","19:30","18:00","Repete a faixa do dia 07/01 com outro tema, para comparar"),
+"06":("2027-01-12","18:00","17:00","Teste de começo de noite: tema recomeço"),
+"08":("2027-01-13","21:00","16:00","Teste de noite com o vídeo mais propenso a gerar comentários")}
 P={
 "01":dict(yt="Ela só tocou na roupa de Jesus (Marcos 5) #shorts",
  tt="Doze anos esperando, e bastou um toque. O que mais me marca não é a cura: é o nome que ela ouviu depois. Qual é o toque que você está adiando?",

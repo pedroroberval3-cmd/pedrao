@@ -42,5 +42,5 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Você já tinha ligado as duas cenas? Qual detalhe da Bíblia só fez sentido para você anos depois?
 
-**Data sugerida:** 01/01/2027 (sexta) · TikTok 18:00 · YouTube 17:00 (horário de Brasília)  
-**Por que testar este horário:** Ano-Novo: tema recomeço.
+**Data sugerida:** 12/01/2027 (terça) · TikTok 18:00 · YouTube 17:00 (horário de Brasília)  
+**Por que testar este horário:** Teste de começo de noite: tema recomeço.

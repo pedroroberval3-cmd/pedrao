@@ -144,8 +144,8 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Sua espera já dura dias, meses ou anos? Conte aqui, sem precisar explicar o motivo.
 
-**Data sugerida:** 31/12/2026 (quinta) · TikTok 19:30 · YouTube 18:00 (horário de Brasília)  
-**Por que testar este horário:** Véspera de Ano-Novo: 'virada da página' conversa com a data.
+**Data sugerida:** 11/01/2027 (segunda) · TikTok 19:30 · YouTube 18:00 (horário de Brasília)  
+**Por que testar este horário:** Repete a faixa do dia 07/01 com outro tema, para comparar.
 
 ---
 
@@ -293,8 +293,8 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Você já tinha ligado as duas cenas? Qual detalhe da Bíblia só fez sentido para você anos depois?
 
-**Data sugerida:** 01/01/2027 (sexta) · TikTok 18:00 · YouTube 17:00 (horário de Brasília)  
-**Por que testar este horário:** Ano-Novo: tema recomeço.
+**Data sugerida:** 12/01/2027 (terça) · TikTok 18:00 · YouTube 17:00 (horário de Brasília)  
+**Por que testar este horário:** Teste de começo de noite: tema recomeço.
 
 ---
 
@@ -388,8 +388,8 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Que outra frase você já ouviu como se fosse versículo? Vale conferir juntos nos próximos vídeos.
 
-**Data sugerida:** 02/01/2027 (sábado) · TikTok 21:00 · YouTube 16:00 (horário de Brasília)  
-**Por que testar este horário:** Teste de sábado à noite com o vídeo mais propenso a gerar comentários.
+**Data sugerida:** 13/01/2027 (quarta) · TikTok 21:00 · YouTube 16:00 (horário de Brasília)  
+**Por que testar este horário:** Teste de noite com o vídeo mais propenso a gerar comentários.
 
 ---
 
@@ -437,7 +437,7 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Se quiser, escreva aqui o nome de quem faz falta. Este é um espaço de respeito.
 
-**Data sugerida:** 03/01/2027 (domingo) · TikTok 19:00 · YouTube 20:00 (horário de Brasília)  
+**Data sugerida:** 10/01/2027 (domingo) · TikTok 19:00 · YouTube 20:00 (horário de Brasília)  
 **Por que testar este horário:** Domingo à noite: tom íntimo.
 
 ---
@@ -487,7 +487,4 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 **Comentário para fixar:** O que você precisa hoje: comer, dormir ou pedir ajuda?
 
 **Data sugerida:** 07/01/2027 (quinta) · TikTok 19:30 · YouTube 18:30 (horário de Brasília)  
-**Por que testar este horário:** Fim de expediente: tema cansaço; repete a faixa do 1º dia para comparar.
-
----
-
+**Por que testar este horário:** Fim de expediente: tema cansaço.

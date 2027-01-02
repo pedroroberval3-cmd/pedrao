@@ -41,5 +41,5 @@ Narração com voz gerada por IA. Texto bíblico: Almeida Corrigida Fiel (ACF).
 
 **Comentário para fixar:** Que outra frase você já ouviu como se fosse versículo? Vale conferir juntos nos próximos vídeos.
 
-**Data sugerida:** 02/01/2027 (sábado) · TikTok 21:00 · YouTube 16:00 (horário de Brasília)  
-**Por que testar este horário:** Teste de sábado à noite com o vídeo mais propenso a gerar comentários.
+**Data sugerida:** 13/01/2027 (quarta) · TikTok 21:00 · YouTube 16:00 (horário de Brasília)  
+**Por que testar este horário:** Teste de noite com o vídeo mais propenso a gerar comentários.
